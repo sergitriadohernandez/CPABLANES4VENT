@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>CPA Blanes 4 Vents</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CPA Blanes 4 Vents · Club de patinaje artístico sobre ruedas en Blanes. Clases para todas las edades y niveles.">
+  <style>
+    :root {
+      --color-principal: #5b6dd8;
+      --color-secundario: #f7f7ff;
+      --color-oscuro: #222;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #333; background: white; }
+    header {
+      background: radial-gradient(circle at top, #8f9dff, #3f4bb8);
+      color: white;
+      text-align: center;
+      padding: 60px 20px 40px;
+    }
+    header h1 { font-size: 2.4rem; margin-bottom: 10px; }
+    header p { font-size: 1.1rem; max-width: 600px; margin: 0 auto 20px; }
+    .btn-principal {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 26px;
+      background: white;
+      color: var(--color-principal);
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.18);
+    }
+    nav {
+      background: white;
+      border-bottom: 1px solid #eee;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      padding: 10px 10px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      text-decoration: none;
+      color: #555;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: var(--color-principal); }
+
+    main { max-width: 1000px; margin: 0 auto; padding: 20px; }
+
+    section { padding: 40px 0; border-bottom: 1px solid #f0f0f0; }
+    section:last-of-type { border-bottom: none; }
+    h2 {
+      color: var(--color-principal);
+      margin-bottom: 16px;
+      font-size: 1.7rem;
+    }
+    p { margin-bottom: 12px; line-height: 1.6; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+
+    .tarjeta {
+      background: var(--color-secundario);
+      border-radius: 14px;
+      padding: 18px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+    }
+    .tarjeta h3 {
+      margin-bottom: 8px;
+      font-size: 1.1rem;
+      color: var(--color-oscuro);
+    }
+    .tarjeta ul { margin-left: 18px; margin-top: 6px; }
+    .tarjeta li { margin-bottom: 4px; }
+
+    .etiqueta {
+      display: inline-block;
+      background: #e4e7ff;
+      color: #333;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      margin-bottom: 6px;
+    }
+
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+    }
+    .galeria-item {
+      background: linear-gradient(135deg, #f4f5ff, #dde1ff);
+      border-radius: 16px;
+      padding: 18px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #444;
+    }
+
+    .contacto-datos p { margin-bottom: 6px; }
+    .contacto-datos strong { color: var(--color-oscuro); }
+
+    .whatsapp-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #25D366;
+      color: white;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 10px 30px;
+      font-size: 0.85rem;
+      color: #777;
+      background: #fafafa;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 40px 16px 26px; }
+      header h1 { font-size: 1.9rem; }
+    }
+  </style>
+</head>
+<body>
+  <header id="inicio">
+    <h1>CPA Blanes 4 Vents</h1>
+    <p>Patinaje artístico en Blanes para todas las edades y niveles. Formación técnica, artística y deportiva en un entorno familiar y motivador.</p>
+    <a href="#contacto" class="btn-principal">Quiero más información</a>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#clases">Clases</a></li>
+      <li><a href="#equipo">Equipo</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#tienda">Tienda</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Patinaje artístico en Blanes</h2>
+      <div class="grid-2">
+        <div>
+          <p>En el CPA Blanes 4 Vents formamos patinadores y patinadoras desde la base hasta niveles avanzados y de competición.</p>
+          <p>Trabajamos técnica, coreografía, expresión artística y valores deportivos para que cada deportista crezca dentro y fuera de la pista.</p>
+        </div>
+        <div class="tarjeta">
+          <span class="etiqueta">Niveles</span>
+          <h3>¿Para quién es el club?</h3>
+          <ul>
+            <li>Iniciación: primeros pasos sobre patines.</li>
+            <li>Perfeccionamiento: técnica, giros y coreografías.</li>
+            <li>Competición: programas, saltos y piruetas.</li>
+            <li>Adultos: aprender o retomar el patinaje.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="clases">
+      <h2>Clases y horarios</h2>
+      <p><em>Horarios orientativos. Si me das los reales, los actualizo.</em></p>
+      <div class="grid-2">
+        <div class="tarjeta">
+          <span class="etiqueta">Horarios</span>
+          <h3>Grupos por nivel</h3>
+          <ul>
+            <li><strong>Iniciación:</strong> Lunes y miércoles, 17:00 - 18:00</li>
+            <li><strong>Intermedio:</strong> Martes y jueves, 18:00 - 19:30</li>
+            <li><strong>Competición:</strong> Viernes, 17:00 - 19:30</li>
+            <li><strong>Adultos:</strong> Sábados, 10:00 - 11:30</li>
+          </ul>
+        </div>
+        <div class="tarjeta">
+          <span class="etiqueta">Cuotas</span>
+          <h3>Precios aproximados</h3>
+          <ul>
+            <li>Iniciación: desde 30 €/mes.</li>
+            <li>Intermedio: desde 40 €/mes.</li>
+            <li>Competición: según horas.</li>
+            <li>Clases particulares: bajo reserva.</li>
+          </ul>
+        </div>
+      </div>
+      <p><strong>Ubicación:</strong> Blanes (puedo añadir el pabellón exacto).</p>
+    </section>
+
+    <section id="equipo">
+      <h2>Equipo técnico</h2>
+      <div class="grid-2">
+        <div>
+          <p>El CPA Blanes 4 Vents cuenta con entrenadores titulados y con experiencia en formación, competición y preparación artística.</p>
+        </div>
+        <div class="tarjeta">
+          <h3>Entrenadores</h3>
+          <ul>
+            <li><strong>Entrenador/a 1:</strong> Técnica y base.</li>
+            <li><strong>Entrenador/a 2:</strong> Coreografía y programas.</li>
+            <li><strong>Monitor/a:</strong> Apoyo en iniciación.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria">
+      <h2>Galería</h2>
+      <p>Cuando tengas fotos reales, las integramos aquí.</p>
+      <div class="galeria">
+        <div class="galeria-item">Entrenamientos</div>
+        <div class="galeria-item">Exhibiciones</div>
+        <div class="galeria-item">Competición</div>
+        <div class="galeria-item">Instalaciones</div>
+      </div>
+    </section>
+
+    <!-- TIENDA COMPLETA -->
+    <section id="tienda">
+      <h2>Tienda oficial</h2>
+      <p>Material oficial del club y equipamiento recomendado para patinadores.</p>
+
+      <div class="galeria">
+
+        <div class="tarjeta">
+          <h3>Camiseta oficial</h3>
+          <p>Camiseta técnica con el logo del club.</p>
+          <p><strong>Precio:</strong> 15 €</p>
+          <p><em>Tallas: 6 a L</em></p>
+        </div>
+
+        <div class="tarjeta">
+          <h3>Sudadera oficial</h3>
+          <p>Sudadera con capucha, cómoda y resistente.</p>
+          <p><strong>Precio:</strong> 25 €</p>
+          <p><em>Tallas: 8 a XL</em></p>
+        </div>
+
+        <div class="tarjeta">
+          <h3>Chaqueta técnica</h3>
+          <p>Chaqueta ligera para entrenamientos y competiciones.</p>
+          <p><strong>Precio:</strong> 30 €</p>
+          <p><em>Tallas: 8 a XL</em></p>
+        </div>
+
+        <div class="tarjeta">
+          <h3>Leggings de entrenamiento</h3>
+          <p>Leggings elásticos y resistentes.</p>
+          <p><strong>Precio:</strong> 18 €</p>
+          <p><em>Tallas: 6 a XL</em></p>
+        </div>
+
+        <div class="tarjeta">
+          <h3>Bolsa de patinaje</h3>
+          <p>Bolsa reforzada para transportar patines.</p>
+          <p><strong>Precio:</strong> 20 €</p>
+        </div>
+
+        <div class="tarjeta">
+          <h3>Mochila oficial</h3>
+          <p>Mochila ligera para entrenamientos.</p>
+          <p><strong>Precio:</strong> 15 €</p>
+        </div>
+
+        <div class="tarjeta">
+          <h3>Fundas para patines</h3>
+          <p>Fundas protectoras de colores.</p>
+          <p><strong>Precio:</strong> 8 €</p>
+          <p><em>Colores: rosa, azul, negro, lila</em></p>
+        </div>
+
+        <div class="tarjeta">
+          <h3>Patines de iniciación</h3>
+          <p>Patines recomendados para empezar.</p>
+          <p><strong>Precio:</strong> 65 €</p>
+          <p><em>Tallas: 28 a 38</em></p>
+        </div>
+
+        <div class="tarjeta">
+          <h3>Ruedas de repuesto</h3>
+          <p>Juego de 8 ruedas para patinaje artístico.</p>
+          <p><strong>Precio:</strong> 22 €</p>
+          <p><em>Durezas: 83A, 85A, 88A</em></p>
+        </div>
+
+        <div class="tarjeta">
+          <h3>Cordones reforzados</h3>
+          <p>Cordones resistentes para patines.</p>
+          <p><strong>Precio:</strong> 4 €</p>
+          <p><em>Colores: blanco, negro, rosa, azul</em></p>
+        </div>
+
+        <div class="tarjeta">
+          <h3>Botella oficial</h3>
+          <p>Botella reutilizable con el logo del club.</p>
+          <p><strong>Precio:</strong> 6 €</p>
+          <p><em>Colores: azul, blanco</em></p>
+        </div>
+
+        <div class="tarjeta">
+          <h3>Chaqueta térmica</h3>
+          <p>Perfecta para entrenar en invierno.</p>
+          <p><strong>Precio:</strong> 28 €</p>
+          <p><em>Tallas: 8 a XL</em></p>
+        </div>
+
+      </div>
+
+      <p style="margin-top: 20px;">
+        Para comprar cualquier producto, contacta con nosotros por WhatsApp o en la pista durante los entrenamientos.
+      </p>
+    </section>
+
+    <!-- FIN TIENDA -->
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <div class="grid-2">
+        <div class="contacto-datos">
+          <p><strong>Email:</strong> info@cpablanes4vents.com</p>
+          <p><strong>Teléfono / WhatsApp:</strong> +34 600 000 000</p>
+          <p><strong>Instagram:</strong> @cpablanes4vents</p>
+          <a class="whatsapp-btn" href="https://wa.me/34600000000" target="_blank" rel="noopener">
+            Escribir por WhatsApp
+          </a>
+        </div>
+        <div class="tarjeta">
+          <h3>Información para inscribirse</h3>
+          <p>Indícanos:</p>
+          <ul>
+            <li>Nombre y edad.</li>
+            <li>Nivel aproximado.</li>
+            <li>Horario preferente.</li>
+            <li>Objetivo: ocio, perfeccionamiento o competición.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 CPA Blanes 4 Vents · Web generada con IA</p>
+  </footer>
+</body>
+</html>
